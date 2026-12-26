@@ -30,27 +30,37 @@ On-time delivery, shipping days, net sales and profit margin, each with a few su
 
 ### 2. Delivery
 
-![image alt](https://github.com/mdmislumiah/Supply-Chain-Delivery-Analysis/blob/a9fd4ae86a8dd8fc53d75b7235b14c2b5a45640e/Images/1-Delivery.png)
+![image alt](https://github.com/mdmislumiah/Supply-Chain-Delivery-Analysis/blob/39a09f2703f77caf25263fe98b9be2b7aaa9d120/Images/2-Delivery.png)
 
 This is the main page. It splits every shipped line into early, on time, one day late, and two or more days late, then compares promised days with actual days for each shipping mode.
 
 ### 3. Markets
 
+![image alt](https://github.com/mdmislumiah/Supply-Chain-Delivery-Analysis/blob/39a09f2703f77caf25263fe98b9be2b7aaa9d120/Images/3-Market%20%26%20Consumers.png)
+
 Late deliveries for 23 regions and five markets, next to sales by market and customer segment. It checks whether the delay is a local problem.
 
 ### 4. Profitability
+
+![image alt](https://github.com/mdmislumiah/Supply-Chain-Delivery-Analysis/blob/39a09f2703f77caf25263fe98b9be2b7aaa9d120/Images/4-Profitability.png)
 
 Profit by month, margin by discount band, profit and losses by market, and a table of products with their margin and share of loss-making lines.
 
 ### 5. Order Risk
 
+![image alt](https://github.com/mdmislumiah/Supply-Chain-Delivery-Analysis/blob/39a09f2703f77caf25263fe98b9be2b7aaa9d120/Images/5-Order%20Risk.png)
+
 Order lines by status, the value of cancelled and suspected-fraud lines, and the payment type behind them.
 
 ### 6. Order List
 
+![image alt](https://github.com/mdmislumiah/Supply-Chain-Delivery-Analysis/blob/39a09f2703f77caf25263fe98b9be2b7aaa9d120/Images/6-Order%20List.png)
+
 One row per order, with its own filters for delivery result, order status and region. Someone in operations can use it to find the late orders behind a percentage.
 
 ### 7. About
+
+![image alt](https://github.com/mdmislumiah/Supply-Chain-Delivery-Analysis/blob/39a09f2703f77caf25263fe98b9be2b7aaa9d120/Images/7-About.png)
 
 Definitions of the measures, main findings and limits of the data, so a reader can check a number without asking me.
 
