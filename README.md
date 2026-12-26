@@ -24,7 +24,7 @@ All pages share one menu. All except About also share the filters for year, mont
 
 ### 1. Overview
 
-[Overview page](https://github.com/mdmislumiah/Supply-Chain-Delivery-Analysis/blob/a9fd4ae86a8dd8fc53d75b7235b14c2b5a45640e/Images/1-Overview.png?raw=true)
+![image alt](https://github.com/mdmislumiah/Supply-Chain-Delivery-Analysis/blob/a9fd4ae86a8dd8fc53d75b7235b14c2b5a45640e/Images/1-Overview.png)
 
 On-time delivery, shipping days, net sales and profit margin, each with a few supporting numbers. Below them are the monthly trends and two scorecards, one by shipping mode and one by market. A manager with one minute only needs this page.
 
