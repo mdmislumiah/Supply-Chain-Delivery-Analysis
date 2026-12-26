@@ -30,6 +30,8 @@ On-time delivery, shipping days, net sales and profit margin, each with a few su
 
 ### 2. Delivery
 
+![image alt](https://github.com/mdmislumiah/Supply-Chain-Delivery-Analysis/blob/a9fd4ae86a8dd8fc53d75b7235b14c2b5a45640e/Images/1-Delivery.png)
+
 This is the main page. It splits every shipped line into early, on time, one day late, and two or more days late, then compares promised days with actual days for each shipping mode.
 
 ### 3. Markets
